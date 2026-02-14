@@ -99,6 +99,8 @@ run('SPH_Poiseuille.m')
 
 ### 2. Kelvin-Helmholtz 不稳定性
 
+> ⚠️ **已知问题**：该算例目前存在 Bug，仿真结果可能不正确，正在修复中。
+
 两层流体剪切流动，展示涡旋演化过程。
 
 **运行：**
@@ -208,6 +210,6 @@ MIT License
 @software{matsph_solver,
   title = {MatSPH-Solver: High-Performance SPH Solver in MATLAB},
   year = {2026},
-  url = {https://github.com/yourusername/MatSPH-Solver}
+  url = {https://github.com/KIYOYOZU/MatSPH-Solver}
 }
 ```
