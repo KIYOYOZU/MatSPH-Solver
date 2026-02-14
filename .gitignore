@@ -1,0 +1,36 @@
+# 编译输出目录
+build/
+
+# 编译临时文件
+*.o
+*.obj
+
+# IDE 配置
+.vscode/
+.idea/
+*.code-workspace
+
+# 临时文件
+*.asv
+*.patch
+tmp.*
+logs/
+
+# 文档草稿
+*.md
+!README.md
+
+# MATLAB 自动生成
+*.autosave
+slprj/
+
+# VTP 流场输出
+vtp_output/
+vtp_*/
+
+# 测试结果图片
+result_*.png
+
+.claude/settings.local.json
+壁面边界条件报告.md
+restart.mat
